@@ -1,0 +1,8 @@
+# Load and preprocess your image
+custom_image = preprocess_custom_image("/content/digit2.jpg")
+
+# Predict
+prediction = model.predict(custom_image)
+predicted_class = np.argmax(prediction)
+
+print(f"Predicted Digit: {predicted_class}")
